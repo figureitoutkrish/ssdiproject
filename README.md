@@ -50,7 +50,7 @@ The Consumer Price Index (CPI) tracks what a typical basket of goods and service
 ## Run it yourself
 
 ```bash
-git clone https://github.com/figureitoutkrish/india-inflation-analysis.git
+git clone https://github.com/figureitoutwithkrish/india-inflation-analysis.git
 cd india-inflation-analysis
 pip install -r requirements.txt
 streamlit run app.py
@@ -72,6 +72,6 @@ The cleaned dataset (`cpi_clean.xlsx`, 132 monthly rows) is included, so it runs
 
 This was a **group project**, built together by:
 
-- **Krish Viramgama** ([@figureitoutkrish](https://github.com/figureitoutkrish))
+- **Krish Viramgama** ([@figureitoutwithkrish](https://github.com/figureitoutwithkrish))
 - **Tanvi Khanvilkar** ([@TanviKhanvilkar-blip](https://github.com/TanviKhanvilkar-blip))
 - **Dhriti Vichivora**
